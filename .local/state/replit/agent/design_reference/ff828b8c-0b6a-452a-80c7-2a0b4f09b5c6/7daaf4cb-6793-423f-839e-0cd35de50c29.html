@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himachal Pradesh Adventure - Trip Confirmation | Deyor Adventures</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    'inter': ['Inter', 'sans-serif'],
+                },
+                colors: {
+                    'primary': '#1E40AF',
+                    'secondary': '#059669',
+                    'accent': '#F59E0B',
+                    'background': '#F8FAFC',
+                    'text': '#1F2937'
+                }
+            }
+        }
+    };
+    </script>
+</head>
+<body class="font-inter bg-background text-text">
+    <!-- @COMPONENT: Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <h1 class="text-2xl font-bold text-primary">Deyor Adventures</h1>
+                    <span class="text-sm text-gray-500">Trip Confirmation</span>
+                </div>
+                <div class="text-right">
+                    <p class="text-sm text-gray-600">Trip ID</p>
+                    <p class="font-semibold text-lg">#2047802</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: HeroSection -->
+    <section class="relative bg-gradient-to-r from-primary to-blue-600 text-white">
+        <!-- A breathtaking panoramic view of Himachal Pradesh mountains with snow-capped peaks -->
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div style="background-image: url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=800'); background-size: cover; background-position: center;" class="relative px-4 sm:px-6 lg:px-8 py-20 min-h-[500px] flex items-center">
+            <div class="max-w-7xl mx-auto relative z-10">
+                <div class="max-w-3xl">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Himachal Pradesh Adventure</h1>
+                    <p class="text-xl md:text-2xl mb-8 text-blue-100">7 Nights • 8 Days • 4 Adults</p>
+                    <div class="flex flex-wrap gap-6 text-lg">
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>August 17 - 24, 2025</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-2.197m3 2.197V9a3 3 0 00-6 0v12.197z"></path>
+                            </svg>
+                            <span>4 Adults</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>Himachal Pradesh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <!-- @COMPONENT: QuickOverview -->
+        <div class="bg-white rounded-2xl shadow-lg p-8 mb-12">
+            <h2 class="text-3xl font-bold mb-8 text-center">Your Adventure Awaits</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-secondary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">8 Days Journey</h3>
+                    <p class="text-gray-600">From Chandigarh through the majestic Himalayas</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-accent/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Premium Stays</h3>
+                    <p class="text-gray-600">Carefully selected accommodations with mountain views</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">All Inclusive</h3>
+                    <p class="text-gray-600">Transportation, meals, and accommodations included</p>
+                </div>
+            </div>
+        </div>
+        <!-- @END_COMPONENT: QuickOverview -->
+
+        <!-- @COMPONENT: AccommodationSection -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Your Accommodations</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Sangla Mansion -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <!-- Beautiful view of Sangla valley with traditional architecture -->
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Sangla Mansion accommodation" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Sangla Mansion</h3>
+                        <div class="flex items-center text-sm text-gray-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Check-in: August 18th
+                        </div>
+                        <div class="text-sm text-gray-700 mb-3">
+                            <p>2 Deluxe Rooms • 4 Guests</p>
+                            <p class="text-secondary font-medium">Dinner + Breakfast</p>
+                        </div>
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <p class="text-sm text-blue-700">Night 2 of your journey</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kalpa Mansion -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <!-- Stunning mountain view from Kalpa with snow-capped peaks -->
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Kalpa Mansion mountain views" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Kalpa Mansion</h3>
+                        <div class="flex items-center text-sm text-gray-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Check-in: August 19th
+                        </div>
+                        <div class="text-sm text-gray-700 mb-3">
+                            <p>2 Deluxe Rooms • 4 Guests</p>
+                            <p class="text-secondary font-medium">Dinner + Breakfast</p>
+                        </div>
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <p class="text-sm text-blue-700">Night 3 of your journey</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chandrataal Camps -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <!-- Pristine Chandrataal lake with crystal clear blue waters surrounded by mountains -->
+                    <img src="https://pixabay.com/get/gfd5411e7134d797e1547795e6ac0051a4dd6dea6ab7ee3e850d3294a4634ba4314d98ffa83c2efd87e8daf13e0019be57f7cc0cfd82396339bc65c9003a46fad_1280.jpg" alt="Chandrataal lake camping site" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Chandrataal Camps</h3>
+                        <div class="flex items-center text-sm text-gray-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Check-in: August 22nd
+                        </div>
+                        <div class="text-sm text-gray-700 mb-3">
+                            <p>2 Deluxe Tents • 4 Guests</p>
+                            <p class="text-secondary font-medium">Dinner + Breakfast</p>
+                        </div>
+                        <div class="bg-accent/10 p-3 rounded-lg">
+                            <p class="text-sm text-accent-600">Night 6 - Starlit camping</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- River Pine Resorts -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <!-- Luxurious mountain resort in Manali with pine forests -->
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="River Pine Resorts Manali" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">River Pine Resorts & Spa</h3>
+                        <div class="flex items-center text-sm text-gray-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Check-in: August 23rd
+                        </div>
+                        <div class="text-sm text-gray-700 mb-3">
+                            <p>2 Deluxe Rooms • 4 Guests</p>
+                            <p class="text-secondary font-medium">Dinner + Breakfast</p>
+                        </div>
+                        <div class="bg-green-50 p-3 rounded-lg">
+                            <p class="text-sm text-green-700">Night 7 - Final luxury stay</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: AccommodationSection -->
+
+        <!-- @COMPONENT: ItinerarySection -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Day-by-Day Itinerary</h2>
+            
+            <div class="space-y-8">
+                <!-- Day 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Scenic drive through Shivalik Hills with lush green landscapes -->
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Drive to Shimla through hills" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">1</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Chandigarh to Shimla</h3>
+                                    <p class="text-gray-600">Sunday, August 17th, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Travel from Chandigarh to Shimla by road (approx. 115 km, 4–5 hours). Drive through the scenic Shivalik Hills, passing towns like Parwanoo and Solan. As you ascend, enjoy lush pine forests and cool mountain air. Arrive in Shimla, ready to explore its colonial charm and breathtaking hilltop views.</p>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                4-5 hours journey
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Beautiful Sangla valley with Baspa river and mountains -->
+                            <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Sangla valley with Baspa river" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">2</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Shimla to Sangla</h3>
+                                    <p class="text-gray-600">Monday, August 18th, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Travel from Shimla to Sangla (around 220 km, 7-8 hours). The scenic drive takes you through Rampur and follows the beautiful Baspa River. Upon arrival in Sangla, enjoy views of the majestic Kinner Kailash Range, explore the quaint villages, visit Bering Nag Temple, and enjoy the lush orchards and peaceful surroundings.</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-gray-600">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    7-8 hours journey
+                                </div>
+                                <div class="flex items-center text-secondary">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                                    </svg>
+                                    Sangla Mansion
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Majestic Kalpa with Kinnaur Kailash mountain range -->
+                            <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Kalpa mountain views with Kinnaur Kailash" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">3</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Sangla to Kalpa via Chitkul</h3>
+                                    <p class="text-gray-600">Tuesday, August 19th, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Travel from Sangla to Kalpa via Chitkul village. First visit Chitkul village. The scenic drive takes you along the Baspa River, passing through the picturesque village of Reckong Peo. Upon reaching Kalpa, enjoy views of the Kinnaur Kailash Range, visit Suicide Point, explore Roghi Village, and relax amidst the serene landscape.</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-accent">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    Chitkul Village Visit
+                                </div>
+                                <div class="flex items-center text-secondary">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                                    </svg>
+                                    Kalpa Mansion
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Dramatic landscape of Spiti valley with ancient monasteries -->
+                            <img src="https://images.unsplash.com/photo-1618083707368-b3823daa2726?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Journey to Kaza through Spiti valley" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">4</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Kalpa to Kaza</h3>
+                                    <p class="text-gray-600">Wednesday, August 20th, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Kalpa to Kaza (200 km) offers stunning views of Nako Lake, Tabo Monastery, Dhankar Monastery, and Pin Valley. The route passes through Reckong Peo, Malling Nallah (landslide-prone), and Spiti's rugged terrain—a true Himalayan adventure!</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-gray-600">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                                    </svg>
+                                    200km journey
+                                </div>
+                                <div class="flex items-center text-accent">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-6m-2 0H3m2-16h14M7 8h6m-6 8h6m-6-4h6"></path>
+                                    </svg>
+                                    Ancient Monasteries
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Key Monastery perched on a hill in Spiti valley -->
+                            <img src="https://pixabay.com/get/g14732a2b880e9ac97a3d90de420337950a64f5d03398383f0657d2acd5ad54ce4ac05d375414aa51ea332a2a8276b0534cbe4463bd5b16b4138a2ec3a185fea3_1280.jpg" alt="Key Monastery in Kaza, Spiti valley" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">5</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Kaza - Local Sightseeing</h3>
+                                    <p class="text-gray-600">Thursday, August 21st, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Explore Kaza, Spiti's vibrant capital, nestled along the Spiti River. Visit the ancient Sakya Tangyud Monastery, then browse the local Kaza Market for Tibetan souvenirs. Drive to Key Monastery, a 1,000-year-old marvel. Experience the tranquility of Chicham Bridge, Asia's highest. Enjoy local cuisine at cozy cafés with stunning valley views.</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-accent">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-6m-2 0H3m2-16h14M7 8h6m-6 8h6m-6-4h6"></path>
+                                    </svg>
+                                    Key Monastery
+                                </div>
+                                <div class="flex items-center text-secondary">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                                    </svg>
+                                    Local Market
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 6 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Pristine Chandrataal lake reflecting mountains in crystal clear waters -->
+                            <img src="https://pixabay.com/get/g7082a1bd2d902a8767a737d0951fec5e8f90d5d186b9bf9dc558a29634698cb3682c47e228099d05f3030a68af62744e3f48d7a355b87c3ec150b8c170ed15b0_1280.jpg" alt="Beautiful Chandrataal lake with mountain reflections" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">6</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Kaza to Chandrataal</h3>
+                                    <p class="text-gray-600">Friday, August 22nd, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Leave Kaza, driving through barren Spiti landscapes via Losar, the last village before Kunzum. Ascend the majestic Kunzum Pass (4,551m), offering stunning Himalayan vistas. Take a thrilling off-road detour to Chandratal Lake, where its shimmering blue waters contrast against the rugged terrain. Camp under a starlit sky, embracing Spiti's surreal beauty.</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-accent">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                                    </svg>
+                                    Kunzum Pass (4,551m)
+                                </div>
+                                <div class="flex items-center text-secondary">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                                    </svg>
+                                    Chandrataal Camps
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 7 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Beautiful Manali valley with pine forests and riverside cafes -->
+                            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Scenic Manali with pine forests and mountains" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">7</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Chandrataal to Manali</h3>
+                                    <p class="text-gray-600">Saturday, August 23rd, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Begin your journey from the serene Chandratal Lake, driving through the rugged terrain of Batal and Chacha-Chachi Dhaba. Cross the adventurous Kunzum Pass (4,551m) and navigate the treacherous Gramphu stretch before reaching the lush valleys of Atal Tunnel. Arrive in Manali, greeted by pine forests, riverside cafes, and bustling markets.</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <div class="flex items-center text-accent">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                    </svg>
+                                    Atal Tunnel
+                                </div>
+                                <div class="flex items-center text-secondary">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                                    </svg>
+                                    River Pine Resorts
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 8 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <!-- Modern Chandigarh cityscape with organized urban planning -->
+                            <img src="https://pixabay.com/get/gc9225928a3a38b9dee7bd5fb45826cac89d3e65580d92f03fc5c9a65755ae45652a2cfb76d845efc393f5a305c181e28d875021962c89894f64a1cfc0b8e623b_1280.jpg" alt="Journey from Manali back to Chandigarh" class="w-full h-48 md:h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mr-4 font-semibold">8</div>
+                                <div>
+                                    <h3 class="text-xl font-semibold">Manali to Chandigarh</h3>
+                                    <p class="text-gray-600">Sunday, August 24th, 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4">Board your car in the afternoon for journey from Manali to Chandigarh (around 310 km, 8-10 hours). Enjoy the scenic views of Kullu Valley as you descend from the mountains. After a few stopovers for refreshments, relax and wake up to the urban landscapes of Chandigarh.</p>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                8-10 hours journey • Airport transfer included
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: ItinerarySection -->
+
+        <!-- @COMPONENT: TransportationSection -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Transportation Details</h2>
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-primary/10 rounded-full p-4 mr-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM21 17a2 2 0 11-4 0 2 2 0 014 0z M13 17h4v-2a2 2 0 00-2-2h-2v4z M9 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h2l2 2h6l2-2h2a2 2 0 012 2v4a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-2">Private Vehicle - Maruti Suzuki Ertiga</h3>
+                        <p class="text-gray-600">Comfortable 7-seater vehicle for your entire journey</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold mb-3 text-lg">Vehicle Features</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Air conditioning for comfort
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Spacious seating for 4 adults
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Ample luggage space
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Professional experienced driver
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3 text-lg">Included Services</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                All toll and parking charges
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Driver accommodation & meals
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Pickup and drop service
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Fuel and maintenance included
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: TransportationSection -->
+
+        <!-- @COMPONENT: InclusionsExclusions -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">What's Included & Excluded</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Inclusions -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-secondary/10 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-secondary">Inclusions</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">Private Vehicle Transfer throughout the trip</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">Accommodation at all mentioned hotels and camps</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">All meals as mentioned (Dinner + Breakfast)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">All applicable toll, parking and driver charges</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">Airport pickup and drop service</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700">5% GST included in the package</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Exclusions -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-red-100 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-red-600">Exclusions</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Any personal expenses, tips, or permits</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Guide and porter services</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Meals not mentioned in the itinerary</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Activities or transfers not mentioned in itinerary</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Medical emergencies and acts of God costs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 text-red-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-700">Extra charges for Rohtang Pass</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: InclusionsExclusions -->
+
+        <!-- @COMPONENT: PaymentSection -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Payment Information</h2>
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- UPI Payment -->
+                    <div class="space-y-4">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-purple-100 rounded-full p-3 mr-4">
+                                <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-semibold">UPI Payment</h3>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <p class="text-sm text-gray-600 mb-2">UPI ID</p>
+                            <p class="text-lg font-mono font-semibold text-purple-700" data-bind="payment.upiId">deyor.adventures@icici</p>
+                        </div>
+                    </div>
+
+                    <!-- Bank Transfer -->
+                    <div class="space-y-4">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 rounded-full p-3 mr-4">
+                                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V9a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-semibold">Bank Transfer</h3>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg space-y-3">
+                            <div>
+                                <p class="text-sm text-gray-600">Account Number</p>
+                                <p class="font-mono font-semibold text-blue-700" data-bind="payment.accountNumber">50200020693595</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">IFSC Code</p>
+                                <p class="font-mono font-semibold text-blue-700" data-bind="payment.ifscCode">HDFC0000485</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">Bank Name</p>
+                                <p class="font-semibold text-blue-700" data-bind="payment.bankName">HDFC Bank</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">Branch</p>
+                                <p class="font-semibold text-blue-700" data-bind="payment.branch">Udyog Vihar, Gurgaon</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">Beneficiary Name</p>
+                                <p class="font-semibold text-blue-700" data-bind="payment.beneficiaryName">Deyor Adventures Private Limited</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-amber-50 rounded-lg border border-amber-200">
+                    <div class="flex items-start">
+                        <svg class="w-5 h-5 text-amber-600 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-semibold text-amber-800 mb-1">Important Payment Notes</h4>
+                            <ul class="text-sm text-amber-700 space-y-1">
+                                <li>• Your booking is confirmed only upon receipt of payment</li>
+                                <li>• Please review all booking details carefully before payment</li>
+                                <li>• Changes or cancellations may be subject to fees</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: PaymentSection -->
+
+        <!-- @COMPONENT: TermsConditions -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Terms & Conditions</h2>
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="prose max-w-none">
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Bookings and Reservations</h3>
+                        <div class="space-y-4 text-gray-700">
+                            <p><strong>Booking Process:</strong> When you make a booking or reservation through Deyor, you agree to provide accurate and complete information. Any discrepancies or errors in the information you provide may result in the cancellation of your booking.</p>
+                            <p><strong>Change in Stay:</strong> Deyor holds the right to shift the hotel to the similar category at any point of time.</p>
+                            <p><strong>Payment:</strong> Payments for bookings are due as specified during the booking process. Failure to make payments on time may result in the cancellation of your booking.</p>
+                            <p><strong>Confirmation:</strong> Your booking is considered confirmed only upon receipt of payment and confirmation from Deyor. Please review all booking details carefully to ensure accuracy.</p>
+                            <p><strong>Changes and Cancellations:</strong> Changes to bookings or cancellations may be subject to fees or penalties, as determined by the service providers and Deyor. These fees and penalties may vary depending on the service and timing.</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Travel Documents and Requirements</h3>
+                        <div class="space-y-4 text-gray-700">
+                            <p><strong>Passports and Visas:</strong> It is your responsibility to ensure that you have a valid passport and any required visas or travel documents for your trip. Deyor is not responsible for any issues arising from the lack of proper travel documents.</p>
+                            <p><strong>Health and Vaccinations:</strong> You are responsible for ensuring that you meet all health and vaccination requirements for your travel destinations.</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Travel Insurance</h3>
+                        <p class="text-gray-700">We strongly recommend that you purchase travel insurance to protect against unexpected events such as trip cancellations, delays, or emergencies during your travel. Deyor can assist you in obtaining travel insurance, but the decision to purchase it is ultimately yours.</p>
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Changes to Itineraries</h3>
+                        <div class="space-y-4 text-gray-700">
+                            <p><strong>By Deyor:</strong> We reserve the right to make changes to your itinerary or accommodations due to unforeseen circumstances. We will make every effort to inform you of such changes as soon as possible.</p>
+                            <p><strong>By You:</strong> Any changes requested by you to your itinerary may be subject to fees or penalties, as determined by the service providers and Deyor.</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Liability</h3>
+                        <div class="space-y-4 text-gray-700">
+                            <p><strong>Service Providers:</strong> Deyor acts as an intermediary between you and service providers such as airlines, hotels, and tour operators. We are not liable for any actions, omissions, or negligence on the part of these service providers.</p>
+                            <p><strong>Force Majeure:</strong> Deyor is not liable for any disruptions, cancellations, or delays caused by circumstances beyond our control, including natural disasters, strikes, political unrest, or other force majeure events.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Governing Law</h3>
+                        <p class="text-gray-700">These Terms and your use of Deyor are governed by the laws of Gurgaon, and any disputes shall be resolved in the courts of Gurgaon. We reserve the right to update and modify these Terms and Conditions at any time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: TermsConditions -->
+    </main>
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Deyor Adventures</h3>
+                    <p class="text-blue-100 mb-4">Your trusted partner for unforgettable travel experiences across the majestic Himalayas and beyond.</p>
+                    <div class="flex space-x-4">
+                        <button class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-colors duration-200">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </button>
+                        <button class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-colors duration-200">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </button>
+                        <button class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-colors duration-200">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.042-3.441.219-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.888-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.357-.631-2.748-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Information</h4>
+                    <div class="space-y-3 text-blue-100">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>2nd Floor, Enkay Centre, Wing - B, Udyog Vihar Phase V, Sector 19, Gurugram, Haryana 122022</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 7.89a2 2 0 002.83 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>info@deyoradventures.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>+91 XXX XXX XXXX</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Trip Details</h4>
+                    <div class="space-y-2 text-blue-100">
+                        <p><span class="font-medium">Trip ID:</span> #2047802</p>
+                        <p><span class="font-medium">Traveler:</span> Majid Khan</p>
+                        <p><span class="font-medium">Duration:</span> 7 Nights, 8 Days</p>
+                        <p><span class="font-medium">Guests:</span> 4 Adults</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-400/20 mt-8 pt-8 text-center text-blue-200">
+                <p>&copy; 2025 Deyor Adventures Private Limited. All rights reserved.</p>
+                <p class="mt-2 text-sm">Making your travel dreams come true, one adventure at a time.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement React component state management
+        // TODO: Add form validation and submission handling
+        // TODO: Implement image lazy loading for better performance
+        // TODO: Add print functionality for the itinerary
+        // TODO: Implement mobile-responsive navigation menu
+        
+        (function() {
+            // Print functionality
+            const addPrintButton = () => {
+                const printBtn = document.createElement('button');
+                printBtn.innerHTML = `
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                    </svg>
+                    Print Itinerary
+                `;
+                printBtn.className = 'fixed bottom-6 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg hover:bg-primary/90 transition-colors duration-200 flex items-center z-50';
+                printBtn.onclick = () => window.print();
+                document.body.appendChild(printBtn);
+            };
+
+            // Initialize print button
+            document.addEventListener('DOMContentLoaded', addPrintButton);
+
+            // Smooth scroll for internal navigation
+            document.addEventListener('click', (e) => {
+                if (e.target.matches('a[href^="#"]')) {
+                    e.preventDefault();
+                    const target = document.querySelector(e.target.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
